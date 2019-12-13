@@ -3,6 +3,8 @@
 ## Prerequisites
 1. Python3 is installed and updated
 
+2. Current working directory is Artemis project directory
+
 ## Steps
 1. Ensure pip is installed and is the latest version
 
@@ -11,3 +13,7 @@
 2. Create a venv called 'env'
 
     ```python3 -m venv env```
+
+3. Activate the virtual environment _(Note: VSCode can do this for you)_
+
+    ```source env/bin/activate```
