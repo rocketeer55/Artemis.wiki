@@ -33,6 +33,10 @@
 
     ```brew services start postgresql```
 
+3. Create postgres user
+
+    ```createuser postgres```
+
 ### Linux (Ubuntu/Debian)
 1. Install postgresql server packages using apt
 
