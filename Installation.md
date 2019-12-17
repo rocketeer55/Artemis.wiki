@@ -42,7 +42,8 @@
 
     ```sudo apt install postgresql postgresql-contrib```
 
-Once PostgreSQL is installed, you can connect to its CLI using
+## Create database tables
+1. Run the models.py python file to create all tables
 
-    psql postgres
+    ```python3 backend/models.py```
 
