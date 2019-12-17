@@ -1,11 +1,11 @@
-# Create Python3 virtual environment (Linux / MacOS)
+## Create Python3 virtual environment (Linux / MacOS)
 
-## Prerequisites
+### Prerequisites
 1. Python3 is installed and updated
 
 2. Current working directory is Artemis project directory
 
-## Steps
+### Steps
 1. Ensure pip is installed and is the latest version
 
     ```python3 -m pip install --user --upgrade pip```
@@ -17,3 +17,28 @@
 3. Activate the virtual environment _(Note: VSCode can do this for you)_
 
     ```source env/bin/activate```
+
+4. Install pip dependencies
+
+    ```python3 -m pip --user -r requirements.txt```
+
+## Install PostgreSQL
+
+### MacOS (Homebrew)
+1. Install postgres package using Homebrew
+
+    ```brew install postgres```
+
+2. Start the postgresql service
+
+    ```brew services start postgresql```
+
+### Linux (Ubuntu/Debian)
+1. Install postgresql server packages using apt
+
+    ```sudo apt install postgresql postgresql-contrib```
+
+Once PostgreSQL is installed, you can connect to its CLI using
+
+    psql postgres
+
