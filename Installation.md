@@ -3,7 +3,11 @@
 ### Prerequisites
 1. Python3 is installed and updated
 
-2. Current working directory is Artemis project directory
+2. Pip (python3) is installed and updated
+    
+    ```sudo apt install python3-pip```
+
+3. Current working directory is Artemis project directory
 
 ### Steps
 1. Ensure pip is installed and is the latest version
