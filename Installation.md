@@ -24,7 +24,7 @@
 
 4. Install pip dependencies
 
-    ```python3 -m pip --user -r requirements.txt```
+    ```python3 -m pip -r requirements.txt```
 
 ## Install PostgreSQL
 
