@@ -47,3 +47,8 @@
 
     ```python3 backend/models.py```
 
+### For Vaadin install Node.js
+
+    ```sudo apt install nodejs```
+    ```sudo apt install npm```
+    ```nodjs -v```
